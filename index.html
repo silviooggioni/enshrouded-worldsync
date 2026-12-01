@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home | Enshrouded WorldSync</title>
+<style>*{box-sizing:border-box}body{margin:0;background:#f5f7f5;color:#24342d;font:16px/1.65 system-ui,-apple-system,Segoe UI,sans-serif}header{background:#193e32;color:#fff;padding:22px max(24px,calc((100% - 780px)/2));}header strong{display:block;font-size:19px}nav{display:flex;flex-wrap:wrap;gap:22px;margin-top:8px}nav a{color:#d8eee4}main{max-width:828px;margin:36px auto;padding:0 24px}article{background:white;border:1px solid #dce5df;border-radius:12px;padding:clamp(20px,5vw,44px)}h1{font-size:clamp(28px,5vw,38px);line-height:1.2;margin:0 0 16px}h2{font-size:21px;line-height:1.35;margin:30px 0 9px}p,ul,ol{margin:10px 0 16px}a{color:#146749;text-underline-offset:3px}a:focus-visible{outline:2px solid #b7791f;outline-offset:4px}.meta{color:#52665a;font-size:14px}.note{border-left:3px solid #5b927b;padding:12px 16px;background:#edf5ef}footer{max-width:828px;margin:20px auto 40px;padding:0 24px;color:#52665a;font-size:14px}code{overflow-wrap:anywhere}</style>
+</head>
+<body>
+<header><strong>Enshrouded WorldSync</strong><nav aria-label="Navigazione"><a href="index.html">Home</a><a href="privacy.html">Privacy</a><a href="index.html#termini">Condizioni d’uso</a></nav></header>
+<main><article><p class="meta">Utilità Windows · Progetto privato</p>
+<h1>Enshrouded WorldSync</h1>
+<p>Enshrouded WorldSync è una piccola utilità locale per Windows che consente a un gruppo di amici di condividere e sincronizzare il salvataggio di un mondo di Enshrouded attraverso una cartella privata di Google Drive.</p>
+<h2>Come funziona</h2>
+<ol><li>Prima di ospitare una partita, il programma scarica l’ultimo salvataggio condiviso e crea una copia di sicurezza locale.</li><li>Durante la partita, il gioco utilizza il salvataggio locale. Un indicatore di occupazione segnala agli altri membri che il mondo è in uso.</li><li>Alla chiusura del gioco, il programma carica le modifiche, conserva una copia storica e verifica il trasferimento prima di rilasciare il mondo.</li></ol>
+<p>Viene sincronizzato soltanto il file del mondo selezionato. I file dei personaggi non vengono trasferiti. Non è un server di gioco permanente.</p>
+<h2>Accesso a Google Drive</h2>
+<p>Il programma utilizza <a href="https://rclone.org/">Rclone</a> e Google Drive API. Ogni partecipante autorizza l’accesso tramite il proprio account Google. La configurazione attuale richiede il permesso di lettura e scrittura sull’intero Drive (scope <code>https://www.googleapis.com/auth/drive</code>), mentre le operazioni dello script sono indirizzate alla sola cartella condivisa selezionata dall’utente. L’autorizzazione può essere revocata in qualsiasi momento.</p>
+<p>Per maggiori informazioni, consulta l’<a href="privacy.html">informativa sulla privacy</a>.</p>
+<h2 id="termini">Condizioni d’uso</h2>
+<p>L’utilità è destinata all’uso privato del gruppo, senza corrispettivo. Ogni partecipante deve avere il diritto di utilizzare il gioco e i file condivisi e rispettare le condizioni dei servizi utilizzati. Non condividere credenziali o dati non pertinenti al mondo.</p>
+<p class="note">Il programma è un prototipo, fornito senza garanzia di funzionamento. Il blocco delle sessioni è cooperativo, non assoluto: un solo utente deve ospitare alla volta. Conservare sempre copie di sicurezza e attendere la conferma del trasferimento prima di spegnere il PC o cambiare host.</p>
+<h2>Contatti</h2><p>Per assistenza, segnalazioni e richieste sulla privacy, rivolgersi al responsabile del progetto nel gruppo privato oppure utilizzare l’indirizzo di assistenza indicato nella schermata di consenso OAuth di Google.</p></article></main>
+<footer>Enshrouded WorldSync · Progetto indipendente per uso privato. Non affiliato a Keen Games, Google o Rclone.</footer>
+</body></html>

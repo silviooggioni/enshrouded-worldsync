@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Informativa sulla privacy | Enshrouded WorldSync</title>
+<style>*{box-sizing:border-box}body{margin:0;background:#f5f7f5;color:#24342d;font:16px/1.65 system-ui,-apple-system,Segoe UI,sans-serif}header{background:#193e32;color:#fff;padding:22px max(24px,calc((100% - 780px)/2));}header strong{display:block;font-size:19px}nav{display:flex;flex-wrap:wrap;gap:22px;margin-top:8px}nav a{color:#d8eee4}main{max-width:828px;margin:36px auto;padding:0 24px}article{background:white;border:1px solid #dce5df;border-radius:12px;padding:clamp(20px,5vw,44px)}h1{font-size:clamp(28px,5vw,38px);line-height:1.2;margin:0 0 16px}h2{font-size:21px;line-height:1.35;margin:30px 0 9px}p,ul,ol{margin:10px 0 16px}a{color:#146749;text-underline-offset:3px}a:focus-visible{outline:2px solid #b7791f;outline-offset:4px}.meta{color:#52665a;font-size:14px}.note{border-left:3px solid #5b927b;padding:12px 16px;background:#edf5ef}footer{max-width:828px;margin:20px auto 40px;padding:0 24px;color:#52665a;font-size:14px}code{overflow-wrap:anywhere}</style>
+</head>
+<body>
+<header><strong>Enshrouded WorldSync</strong><nav aria-label="Navigazione"><a href="index.html">Home</a><a href="privacy.html">Privacy</a><a href="index.html#termini">Condizioni d’uso</a></nav></header>
+<main><article><h1>Informativa sulla privacy</h1>
+<p class="meta">Ultimo aggiornamento: 1 dicembre 2026</p>
+<p>Questa informativa descrive il trattamento dei dati nell’attuale prototipo di Enshrouded WorldSync, un’utilità locale destinata a un gruppo privato di amici. Il responsabile del progetto è l’amministratore della cartella Google Drive condivisa.</p>
+<h2>1. Dati utilizzati e finalità</h2>
+<p>Il programma usa Google Drive API tramite Rclone per leggere, scaricare, creare, aggiornare e rimuovere i file necessari alla sincronizzazione del mondo. In particolare:</p>
+<ul><li>il file del mondo selezionato, pubblicato come <code>world.ksd</code>, e le sue copie storiche;</li><li>i file temporanei di occupazione, che contengono il nome scelto dal giocatore, il nome del computer, l’orario UTC e il tipo di operazione;</li><li>i metadati dei file necessari a individuare e verificare i trasferimenti.</li></ul>
+<p>Queste informazioni servono a mantenere aggiornato il mondo, ridurre i conflitti e consentire il recupero dei salvataggi. I file dei personaggi non vengono trasferiti. Lo script non consulta Gmail, contatti o calendari.</p>
+<h2>2. Autorizzazione Google e ampiezza del permesso</h2>
+<p>Ogni utente concede volontariamente a Rclone l’accesso al proprio Google Drive tramite OAuth. L’attuale configurazione utilizza lo scope completo <code>https://www.googleapis.com/auth/drive</code>, che tecnicamente permette di leggere e modificare anche altri file del Drive. Lo script indirizza le proprie operazioni esclusivamente alla cartella selezionata dall’utente tramite il suo identificativo. Questa limitazione operativa non riduce l’ampiezza del permesso OAuth concesso a Rclone.</p>
+<p>Le credenziali e i token OAuth sono gestiti da Rclone e conservati nella configurazione locale del singolo utente. Non devono essere condivisi con gli altri partecipanti o pubblicati. Il programma non richiede la password Google direttamente.</p>
+<h2>3. Condivisione e conservazione</h2>
+<p>I salvataggi e i dati di occupazione sono accessibili ai partecipanti autorizzati alla cartella condivisa. I file transitano tramite Google Drive; non esiste un ulteriore server di raccolta dati gestito dal progetto. I salvataggi precedenti rimangono nella sottocartella <code>history</code> fino alla loro eliminazione manuale; i backup locali rimangono sui singoli PC. I file di occupazione vengono rimossi al termine delle operazioni riuscite o durante il recupero concordato dopo un errore.</p>
+<p>I dati ottenuti dalle API Google non vengono venduti, utilizzati per pubblicità, profilazione o addestramento di modelli AI. Non vengono comunicati ad altri soggetti, salvo quanto necessario per la funzionalità richiesta e gli eventuali obblighi di legge.</p>
+<h2>4. Sicurezza e controllo dell’utente</h2>
+<p>I trasferimenti tramite Rclone utilizzano le connessioni HTTPS di Google Drive. L’accesso alla cartella è gestito mediante le autorizzazioni Google Drive. Il programma crea copie di sicurezza e verifica i file, ma non garantisce l’assenza di conflitti o perdita di dati. Proteggere il PC, la configurazione Rclone e i backup locali.</p>
+<p>È possibile revocare l’autorizzazione dalla pagina <a href="https://myaccount.google.com/connections">Connessioni dell’account Google</a>, rimuovere il profilo Rclone locale e chiedere all’amministratore la rimozione dell’accesso alla cartella o dei dati personali presenti nei file condivisi. La revoca non cancella automaticamente i file o i backup già creati.</p>
+<h2>5. Servizi esterni e sito web</h2>
+<p>Il trattamento da parte di Google è descritto nelle sue <a href="https://policies.google.com/privacy?hl=it">norme sulla privacy</a>. Questo sito informativo statico non contiene moduli, cookie propri o strumenti di analisi. Il servizio di hosting GitHub Pages può trattare dati tecnici di accesso secondo l’<a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">informativa di GitHub</a>.</p>
+<h2>6. Google API Services User Data Policy</h2>
+<p>Il trattamento dei dati ricevuti dalle API Google è limitato alle finalità descritte in questa informativa e deve rispettare la <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, inclusi i requisiti Limited Use applicabili.</p>
+<h2>7. Contatti e aggiornamenti</h2>
+<p>Per informazioni, richieste di accesso, rettifica o cancellazione dei dati personali, contattare il responsabile del progetto nel gruppo privato o mediante l’indirizzo di assistenza indicato nella schermata di consenso OAuth di Google. L’informativa sarà aggiornata se cambieranno le funzionalità o i dati utilizzati.</p>
+<p><a href="index.html">Torna alla home page</a></p></article></main>
+<footer>Enshrouded WorldSync · Progetto indipendente per uso privato. Non affiliato a Keen Games, Google o Rclone.</footer>
+</body></html>
